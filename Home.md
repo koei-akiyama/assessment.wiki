@@ -1,2 +1,3 @@
-Welcome to the assessment wiki!
 #あなたのいいところ診断について
+##診断結果
+[こちら](Results)
